@@ -305,6 +305,12 @@ header h1 {
 }
 
 /* PHOTOGRAPHY GALLERY */
+
+.photography-card {
+    position: relative;
+    overflow: hidden;
+}
+
 .photography-gallery {
     position: absolute;
     inset: 0;
