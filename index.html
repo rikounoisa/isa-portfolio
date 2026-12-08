@@ -1,0 +1,333 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isa's Web Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <a href="#home" class="logo">
+
+    <svg class="moth-logo" viewBox="0 0 100 100"
+         xmlns="http://www.w3.org/2000/svg">
+
+        <g fill="none" stroke="currentColor"
+           stroke-width="3" stroke-linecap="round"
+           stroke-linejoin="round">
+
+            <!-- Upper wings -->
+            <path d="M48 47 C35 20 12 15 12 30
+                     C12 44 29 52 46 53"/>
+
+            <path d="M52 47 C65 20 88 15 88 30
+                     C88 44 71 52 54 53"/>
+
+            <!-- Lower wings -->
+            <path d="M46 53 C30 48 20 62 28 72
+                     C36 80 45 66 49 55"/>
+
+            <path d="M54 53 C70 48 80 62 72 72
+                     C64 80 55 66 51 55"/>
+
+            <!-- Body and antennae -->
+            <path d="M50 39 L50 68"/>
+            <path d="M50 42 L43 33"/>
+            <path d="M50 42 L57 33"/>
+
+        </g>
+    </svg>
+
+    <span>IA.</span></a>
+
+        <div class="flex-container">
+            <a href="#about" class="item">About</a>
+            <a href="#skills" class="item">Skills</a>
+            <a href="#projects" class="item">Projects</a>
+            <a href="#contact" class="item">Contact</a>
+        </div>
+    </nav>
+
+    <!-- HOME -->
+    <header id="home">
+        <div class="hero-content">
+            <p class="greeting">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hello! <br>This is Isa :D</h1>
+
+            <p class="subtitle">
+                A curious individual wanting to do everything but nothing at the same time.
+            </p>
+
+            <p class="personal-quote">
+                "Still learning, still creating, still figuring things out."
+            </p>
+
+            <a href="#about" class="button">Get to Know Me</a>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ABOUT ME -->
+        <section id="about" class="section">
+            <h2>About Me</h2>
+
+            <div class="card about-card">
+                <p>
+                    I'm a Grade 12 student enrolled in the
+                    IT strand, specializing in
+                    Mobile and Web Application Development.
+                    I'm currently in my final year of high school,
+                    <i>not prepared</i> for the next chapter of my life.
+                    <span style="font-size: 0.8em;">
+                        (The real adulting thing)
+                    </span>
+                </p>
+            </div>
+        </section>
+
+        <!-- MY INTERESTS -->
+        <section id="interests" class="section">
+            <h2>My Interests</h2>
+
+            <div class="interest-container">
+
+                <!-- PLAYING BASS -->
+                <div class="card interest-card bass-card">
+
+                    <div class="interest-content">
+                        <h3>Playing Bass</h3>
+                        <p>Making music with our church worship team.</p>
+                    </div>
+
+                    <div class="bass-photos">
+                        <img src="images/bass1.JPG" alt="Playing bass">
+                        <img src="images/bass2.JPG" alt="Bass practice">
+                        <img src="images/bass3.jpeg" alt="Playing with the worship team">
+                        <img src="images/bass4.jpg" alt="Another bass moment">
+                    </div>
+
+                </div>
+
+                <!-- ACOUSTIC GUITAR -->
+                <div class="card interest-card guitar-card">
+
+                    <div class="interest-content">
+                        <h3>Acoustic Guitar</h3>
+                        <p>My favorite instrument to play.</p>
+                    </div>
+
+                    <div class="guitar-photos">
+                        <img src="images/pg1.png" alt="Playing acoustic guitar">
+                        <img src="images/pg2.png" alt="Song covers">
+                        <img src="images/pg3.png" alt="Guitar practice">
+                        <img src="images/pg4.png" alt="More song covers">
+                    </div>
+
+                </div>
+
+                <!-- SONGWRITING -->
+                <div class="card interest-card songwriting-card">
+
+                    <div class="interest-content">
+                        <h3>Songwriting</h3>
+                        <p>Turning thoughts and ideas into melodies and songs.</p>
+                    </div>
+
+                    <div class="songwriting-carousel">
+
+                        <iframe class="song-video active"
+                            data-src="https://www.youtube.com/embed/ufhJRnD37DU"
+                            src="https://www.youtube.com/embed/ufhJRnD37DU"
+                            title="Songwriting video 1"
+                            allowfullscreen>
+                        </iframe>
+
+                        <iframe class="song-video"
+                            data-src="https://www.youtube.com/embed/KJ2128g4wl8"
+                            title="Songwriting video 2"
+                            allowfullscreen>
+                        </iframe>
+
+                        <iframe class="song-video"
+                            data-src="https://www.youtube.com/embed/GFc0POPP-R4"
+                            title="Songwriting video 3"
+                            allowfullscreen>
+                        </iframe>
+
+                        <button class="prev-btn" onclick="changeVideo(-1)">&#10094;</button>
+
+                        <button class="next-btn" onclick="changeVideo(1)">&#10095;</button>
+
+                        <p class="video-count">1 / 3</p>
+
+                    </div>
+
+                </div>
+                
+                <!-- PHOTOGRAPHY -->
+                <div class="card interest-card photography-card">
+
+                    <div class="interest-content">
+                        <h3>Photography</h3>
+                        <p>Capturing little moments and finding beauty in everyday things.</p>
+                    </div>
+
+                    <div class="photography-gallery">
+
+                        <img src="images/photo1.jpg" alt="Photography 1">
+                        <img src="images/photo2.jpg" alt="Photography 2">
+                        <img src="images/photo3.jpg" alt="Photography 3">
+                        <img src="images/photo4.jpg" alt="Photography 4">
+                        <img src="images/photo5.jpg" alt="Photography 5">
+                        <img src="images/photo6.jpg" alt="Photography 6">
+                        <img src="images/photo7.jpg" alt="Photography 7">
+                        <img src="images/photo8.jpg" alt="Photography 8">
+
+                    </div>
+
+                    </div>
+
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills" class="section">
+            <h2>My Skills</h2>
+
+            <div class="grid-container">
+                <div class="card skill-card">Communication</div>
+                <div class="card skill-card">Adaptability</div>
+                <div class="card skill-card">Active Listening</div>
+                <div class="card skill-card">Fast Learner</div>
+            </div>
+        </section>
+
+        <!-- GOALS -->
+        <section id="goals" class="section">
+            <h2>My Goals</h2>
+
+            <div class="card">
+                <ol>
+                    <li>Improve my coding skills and knowledge.</li>
+                    <li>Build and improve this web portfolio.</li>
+                    <li>Become a successful professional in whatever field I work in.</li>
+                    <li>Continue to learn and grow as a person.</li>
+                    <li>Many many more</li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="section">
+            <h2>My Projects</h2>
+
+            <div class="grid-container project-grid">
+
+                <!-- PORTFOLIO WEBSITE -->
+                <div class="card project-card">
+                    <img src="images/portfolio.jpg" alt="Portfolio website preview" class="project-image">
+
+                    <p class="project-type">PERSONAL PROJECT</p>
+                    <h3>Portfolio Website</h3>
+
+                    <p>
+                        A personal website showcasing my interests,
+                        skills, experiences, and projects.
+                    </p>
+                </div>
+
+                <!-- FLEXYVE -->
+                <div class="card project-card">
+
+                    <img src="images/flexyve.jpeg"
+                        alt="FLEXYVE application preview"
+                        class="project-image">
+
+                    <p class="project-type">APPLICATION DEVELOPMENT</p>
+
+                    <h3>FLEXYVE</h3>
+
+                    <p>
+                        An application concept that combines shopping,
+                        food delivery, and transportation.
+                        This is an application for our ILS at STI College Las Piñas.
+                    </p>
+
+                </div>
+
+                <!-- SCHOOL ACTIVITIES -->
+                <div class="card project-card school-card">
+
+                    <div class="school-content">
+                        <h3>School Activities</h3>
+                        <p>A collection of my projects, activities, and experiences throughout my IT journey.
+                            <br>This includes some of my past projects from grade 11. Individual and group projects are included in this collection.
+                        </p>
+                        <span class="view-text">Hover to explore →</span>
+                    </div>
+
+                    <div class="school-gallery">
+                        <img src="images/school.JPG" alt="School activity">
+                        <img src="images/school2.jpg" alt="School activity 2">
+                        <img src="images/school3.jpg" alt="School activity 3">
+                        <img src="images/school4.JPG" alt="School activity 4">
+                        <img src="images/school5.jpeg" alt="School activity 5">
+                        <img src="images/school6.png" alt="School activity 6">
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="section">
+            <h2>Contact Me</h2>
+
+            <div class="card contact-card">
+
+                <img src="images/isa.JPG"
+                    alt="Picture ni Isa"
+                    class="profile-image">
+
+                <p>You can contact me through my profile links</p>
+
+                <div class="social-links">
+                    <a href="mailto:YOUR_EMAIL">Email Me</a>
+
+                    <a href="YOUR_FACEBOOK_LINK" target="_blank" rel="noopener noreferrer">
+                        Facebook
+                    </a>
+
+                    <a href="YOUR_INSTAGRAM_LINK" target="_blank" rel="noopener noreferrer">
+                        Instagram
+                    </a>
+
+                    <a href="YOUR_TIKTOK_LINK" target="_blank" rel="noopener noreferrer">
+                        TikTok
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Isa's Web Portfolio. All Rights Reserved.</p>
+        <a href="#home">Back to Top ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
